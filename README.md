@@ -13,11 +13,11 @@
 
 | N.º | Nombre |
 |-----|--------|
-| 1 | Vale |
-| 2 | Jos |
-| 3 | Sandra |
-| 4 | Anthony |
-| 5 | Andy |
+| 1 | Valeria Ortiz |
+| 2 | Joselyn Guaman |
+| 3 | Sandra Guaman |
+| 4 | Anthony Armas |
+| 5 | Andres Vayas |
 
 ---
 
