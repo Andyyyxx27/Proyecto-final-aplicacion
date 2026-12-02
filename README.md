@@ -1,4 +1,4 @@
-# [Nombre de la aplicación]
+# [AulaLogica]
 
 > [Descripción corta de una línea: qué hace la aplicación]
 
