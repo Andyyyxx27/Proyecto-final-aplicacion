@@ -19,16 +19,20 @@ No usa librerías externas ni base de datos instalada: solo **Java 21**.
 
 **Universidad Técnica de Ambato** ·
 
-Facultad de Ingeniería en Sistemas, Electrónica e Industrial
+Facultad de Ingeniería en Sistemas, Electrónica e Industrial.
+
 **Carrera:** 
 
 Ingeniería en Software · 1.º B
+
 **Asignatura:**
 
 Algoritmos y Lógica de Programación
+
 **Docente:**
 
 Ing. Mg. José Rubén Caiza Caizabuano
+
 **Ciclo académico:** 
 
 Julio – Diciembre 2026
