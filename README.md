@@ -15,6 +15,22 @@ camino de unidades, materia, ejercicios, examen final y un **gato virtual** que 
 
 No usa librerías externas ni base de datos instalada: solo **Java 21**.
 
+## 👥 Integrantes y distribución del trabajo
+
+**Universidad Técnica de Ambato** · Facultad de Ingeniería en Sistemas, Electrónica e Industrial
+**Carrera:** Ingeniería en Software · 1.º B
+**Asignatura:** Algoritmos y Lógica de Programación
+**Docente:** Ing. Mg. José Rubén Caiza Caizabuano
+**Ciclo académico:** Julio – Diciembre 2026
+
+| N.º | Integrante | Responsabilidad |
+|-----|------------|-----------------|
+| 1 | Valeria Ortiz | README y guía de instalación y ejecución |
+| 2 | Joselyn Guaman | Objetivos, recomendaciones, necesidad, perfil del usuario y plan temático |
+| 3 | Sandra Alulema | Informe del proyecto (Hito 1 e informe final) |
+| 4 | Anthony Armas | Código del aplicativo y paso a Java de las tres prácticas del Hito 1 |
+| 5 | Andrés Vayas | Repositorio y pruebas del aplicativo |
+
 ---
 
 ## 1. Requisitos
